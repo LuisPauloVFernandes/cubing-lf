@@ -1,12 +1,3 @@
-# Ficheiros gerados pelo Maven
 target/
-
-# Definições pessoais do IntelliJ IDEA
 .idea/
 *.iml
-out/
-
-# Sistema operativo
-Thumbs.db
-Desktop.ini
-.DS_Store

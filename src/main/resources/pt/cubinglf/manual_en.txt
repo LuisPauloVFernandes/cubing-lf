@@ -1,0 +1,133 @@
+# Quick start
+Welcome to **Cubing LF**, a timer for the official WCA events (and the FTO).
+1. Choose the puzzle in the **Puzzle** list (top left corner).
+2. Scramble the cube with the **scramble** shown below the top bar. The drawing (net and 3D) shows how the cube should look.
+3. Press **space** to start the 15 s inspection.
+4. Hold space until the time turns **green** and release: the timer starts.
+5. Press **any key** to stop. The time is saved and a new scramble appears right away.
+Times, statistics and sessions are in the panel on the right.
+
+# Timing
+## With inspection (default)
+- **Space** (press and release) starts the 15 s inspection, as in the WCA.
+- Hold space until the time turns **green** and release to start.
+- Starting after 15 s gives **+2**; after 17 s it is a **DNF** (automatic).
+- **Esc** cancels the inspection.
+- With sounds on you hear one beep at 8 s, two at 12 s, and warnings at 15 s (+2) and 17 s (DNF).
+## Without inspection
+- Turn it off in **Options → 15 s inspection**. Hold space until it turns green and release.
+- Blindfolded events and FMC never have inspection (memorisation counts in the time).
+## During and after the solve
+- Any key stops the timer (in FMC only **Enter**).
+- The **OK / +2 / DNF / Delete** buttons act on the last time.
+- Right-click a time in the list: penalty, copy scramble, reconstruction, comment or delete.
+- When you set a personal best (single, mo3, ao5, ao12 or ao100) a notice appears below the time.
+
+# Events
+The timer has the 17 WCA events and the FTO: 2x2, 3x3, 4x4, 5x5, 6x6, 7x7, 3x3 One-Handed, 3x3 Blindfolded, 3x3 Fewest Moves, 3x3 Multi-Blind, 4x4 Blindfolded, 5x5 Blindfolded, Clock, Megaminx, Pyraminx, Skewb, Square-1 and FTO.
+## Blindfolded (3BLD, 4BLD, 5BLD)
+- No inspection: the time starts when you release space and includes memorisation.
+- The scramble ends with a random cube orientation, as in the WCA.
+## Multi-Blind (MBLD)
+- In **Cubes:** choose how many cubes you will attempt; that many scrambles are generated.
+- **Cube 1 of N** chooses which one is shown; **⧉** copies them all (to print).
+- Limit: 10 minutes per cube, up to 60 minutes. The timer stops by itself at the limit.
+- At the end, enter how many were solved. The result is, for example, **9/10 58:23**.
+- Points = solved − unsolved. It is a DNF with fewer than 2 solved or with negative points.
+## Fewest Moves (FMC)
+- The scramble starts and ends with R' U' F and stays visible during the attempt.
+- Space starts a **60-minute** countdown; **Enter** finishes.
+- Type the solution: the app counts the moves and checks whether it solves the cube.
+- Face and wide turns count 1, rotations x/y/z count 0; M, E and S are not allowed. More than 80 moves or a wrong solution is a DNF.
+- **Simplify** and **Copy inverse scramble** buttons (for the NISS technique).
+- The mo3 is the WCA mean of 3 (e.g. 28.33).
+
+# Scramble and drawing
+## Step by step
+- Moves already done are light, the current one is **orange** and the remaining ones are grey.
+- The **⏮ ◀ ▶ ⏭** buttons (or the **← → Home End** keys, with the timer stopped) step forwards and back.
+- Clicking a move jumps to that point. The drawing shows the puzzle at that point and the 3D animates the move.
+## Net and 3D
+- Dragging the 3D with the mouse rotates it; double-click resets the view.
+- **▶** animates the scramble from the solved puzzle; **⤢** opens a larger window.
+- In **Options → Scramble drawing** you choose net, 3D or both.
+- **New scramble** replaces the current scramble.
+
+# Training modes
+Next to the puzzle there is a list of modes (for 3x3, 3x3 OH, 3BLD, 2x2, Square-1 and FTO). Each mode has its own sessions, statistics and records, separate from the official times.
+- **3x3:** Easy cross, F2L, Last pair + LL, Last layer, ZBLL/COLL, OCLL, PLL, LL corners, LL edges, <R, U>, <L, U>, <R, U, F>.
+- **3BLD:** Corners only, Edges only.
+- **2x2:** <R, U>.  **Square-1:** Cube shape.  **FTO:** Random moves.
+## Step highlight
+In piece modes, the pieces that do not matter are **grey** in the drawing: in Cross you only see the bottom edges and the centres; in PLL the F2L is grey; in OCLL only the top colours. Turn it off in **Options → Highlight the step in training**.
+
+# Sessions and statistics
+- Each puzzle (and each training mode) has its own **sessions**. **New** starts another one; previous ones are kept and can be chosen in the list.
+- **single**: the last and the best time. **mo3**: mean of 3. **ao5, ao12, ao100**: WCA trimmed averages: in ao5 and ao12 the best and worst times are removed, in ao100 the 5 best and the 5 worst. A DNF counts as the worst; with more DNFs than the ones removed, the average is a DNF.
+- In Multi-Blind there is only the best result (the WCA does not use averages).
+- Below: number of valid solves and the session mean.
+
+# History
+The **History** button opens a window with four tabs:
+- **Chart:** how the times evolve, with the ao5, ao12 and ao100 lines.
+- **Histogram:** how many times fall in each interval.
+- **Statistics:** best, worst, mean, median, standard deviation, averages up to ao1000, and the mean TPS of the reconstructions.
+- **Summary:** text with everything, ready to copy (includes scrambles, comments and reconstructions).
+
+# Reconstruction and TPS
+Right-click a time → **Reconstruction...**
+- Type the solution you did. The app checks whether it solves the cube and counts the moves in **HTM, QTM, STM and ETM**.
+- It calculates the **TPS** (turns per second, not counting rotations).
+- The 3D shows the cube at the point the solution has reached; **▶ Play** plays the solution from the scrambled cube.
+- **Simplify** merges consecutive moves of the same layer.
+- Times with a reconstruction have **↻** in the list; hover over them to see the summary.
+- It works for every puzzle except Square-1 and Clock.
+
+# Algorithm notation
+Cubes accept the full notation:
+- Faces: **R U F L D B**, with **'** (inverse), **2** (half turn) or another number (R3 = R').
+- Wide: **Rw**, **3Rw**, or lowercase **r** (two layers). Inner layer: **2R**.
+- Slices: **M** (like L), **E** (like D), **S** (like F). Rotations: **x y z**.
+- Groups and repetitions: **(R U R' U')3**.
+- Commutators **[A, B]** = A B A' B'. Conjugates **[A: B]** = A B A'. Inverse of a group: **[R, U]'**.
+- Comments: **// to the end of the line** or **/* ... */**.
+- Metrics: **HTM** (the WCA one: faces 1, slices 2, rotations 0), **QTM** (half turns count 2), **STM** (slices count 1), **ETM** (everything counts 1, rotations included).
+
+# Adding times by hand
+**Add time...** records a time done on another timer, for the current scramble:
+- **12.34**, **1:02.34** or digits only (**1234** = 12.34).
+- End with **+** for +2 (e.g. 14.34+), or type **DNF**.
+- Multi-Blind: **9/10 58:23**.  FMC: the number of moves (**28**), the solution or **DNF**.
+
+# Stackmat
+- Connect the Stackmat to the microphone or line input with a 3.5 mm cable and choose the input in the **Stackmat** menu.
+- The Stackmat then starts and stops the time. Space only starts the inspection; Esc cancels it.
+- The time turns green when the Stackmat is ready and red with your hands on it. The button shows "connected" when it receives a signal.
+- It works with generations 2 to 5 and with either cable polarity.
+
+# Options
+- **15 s inspection** and **Inspection sounds**.
+- **Scramble drawing**: net and 3D, net only or 3D only.
+- **Highlight the step in training**.
+- **3D animation speed**: from 0.25× to 4×.
+- **Cube colours**: western (WCA standard) or Japanese (blue opposite white).
+- **Save scramble image...**: the net and the 3D as PNG.
+- **Export CSV...**: the session's times, to open in Excel.
+
+# Keyboard shortcuts
+- **Space**: inspection / hold and release to start.
+- **Any key**: stop (in FMC, **Enter**).
+- **Esc**: cancel the inspection.
+- **← →**: previous / next scramble move (timer stopped).
+- **Home / End**: start (solved puzzle) / end of the scramble.
+- **F1**: open this manual.
+- In 3D: **drag** rotates the puzzle; **double-click** resets the view.
+
+# Language
+- The **PT / EN** buttons at the bottom of the side menu choose Portuguese or English.
+- The language changes the next time you open Cubing LF.
+
+# Data and backups
+- Times are stored in **%USERPROFILE%\.cubing-lf\tempos.tsv**.
+- To make a backup, copy the **.cubing-lf** folder.
+- Preferences (chosen puzzle, options) are stored by Java in the Windows registry.

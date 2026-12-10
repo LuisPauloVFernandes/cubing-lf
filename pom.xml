@@ -2,10 +2,10 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>pt.cubos</groupId>
-  <artifactId>cronometro-cubos</artifactId>
-  <version>0.1.0</version>
-  <name>Cronómetro de Cubos</name>
+  <groupId>pt.cubinglf</groupId>
+  <artifactId>cubing-lf</artifactId>
+  <version>0.1.0-SNAPSHOT</version>
+  <name>Cubing LF</name>
 
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
@@ -43,7 +43,6 @@
         <artifactId>maven-surefire-plugin</artifactId>
         <version>3.5.2</version>
       </plugin>
-      <!-- Jar da aplicação com a classe principal (para os instaladores, ver packaging/). -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-jar-plugin</artifactId>
@@ -51,36 +50,17 @@
         <configuration>
           <archive>
             <manifest>
-              <mainClass>pt.cubos.cronometro.Launcher</mainClass>
+              <mainClass>pt.cubinglf.Launcher</mainClass>
             </manifest>
           </archive>
         </configuration>
-      </plugin>
-      <!-- No "mvn package", copia o JavaFX (do sistema onde se constrói) para target/jpackage-input. -->
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-dependency-plugin</artifactId>
-        <version>3.8.1</version>
-        <executions>
-          <execution>
-            <id>copiar-bibliotecas</id>
-            <phase>package</phase>
-            <goals>
-              <goal>copy-dependencies</goal>
-            </goals>
-            <configuration>
-              <includeScope>runtime</includeScope>
-              <outputDirectory>${project.build.directory}/jpackage-input</outputDirectory>
-            </configuration>
-          </execution>
-        </executions>
       </plugin>
       <plugin>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-maven-plugin</artifactId>
         <version>0.0.8</version>
         <configuration>
-          <mainClass>pt.cubos.cronometro.CronometroApp</mainClass>
+          <mainClass>pt.cubinglf.CubingApp</mainClass>
         </configuration>
       </plugin>
     </plugins>

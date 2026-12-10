@@ -1,0 +1,299 @@
+# Traduções para inglês: texto português, tabulação, inglês (\n = mudança de linha)
+Tempos	Times
+Adicionar tempo...	Add time...
+ linha(s) do ficheiro de tempos não foram lidas.	 line(s) of the times file could not be read.
+Não foi possível ler os tempos:\n	Could not read the times:\n
+Inspeção de 15 s (nunca nas cegas nem no FMC)	15 s inspection (never in blindfolded or FMC)
+Sons na inspeção (8 s, 12 s, +2, DNF)	Inspection sounds (8 s, 12 s, +2, DNF)
+Desenho do scramble	Scramble drawing
+Planificação e 3D	Net and 3D
+Só planificação	Net only
+Só 3D	3D only
+Exportar CSV...	Export CSV...
+Destacar a etapa nos treinos (peças fora da etapa a cinzento)	Highlight the step in training (pieces outside the step in grey)
+Velocidade da animação 3D	3D animation speed
+Cores dos cubos	Cube colours
+Gravar imagem do scramble...	Save scramble image...
+Opções	Options
+Usar um Stackmat ligado à entrada de áudio (microfone ou linha)	Use a Stackmat connected to the audio input (microphone or line in)
+Novo scramble	New scramble
+Número de cubos da tentativa (10 minutos por cubo, até 60 minutos)	Number of cubes in the attempt (10 minutes per cube, up to 60 minutes)
+Cubo 	Cube 
+ de 	 of 
+Copiar todos os scrambles (para imprimir)	Copy all scrambles (to print)
+Cubos:	Cubes:
+Início (puzzle resolvido) · tecla Home	Start (solved puzzle) · Home key
+Movimento anterior · tecla ←	Previous move · ← key
+Movimento seguinte · tecla →	Next move · → key
+Fim (scramble completo) · tecla End	End (full scramble) · End key
+Apagar	Delete
+Atual	Current
+Melhor	Best
+Estatísticas	Statistics
+Sessão 	Session 
+Nova	New
+Começar uma sessão nova (as anteriores ficam guardadas)	Start a new session (previous ones are kept)
+Histórico	History
+Gráfico, histograma, estatísticas completas e resumo da sessão	Chart, histogram, full statistics and session summary
+Manual de funcionamento (F1)	User manual (F1)
+Atalhos de teclado	Keyboard shortcuts
+Início rápido	Quick start
+Sobre a Cubing LF	About Cubing LF
+Sobre	About
+Cronómetro para as 17 modalidades oficiais da WCA e o FTO: scrambles oficiais, 	Timer for the 17 official WCA events and the FTO: official scrambles, 
+inspeção, sessões, estatísticas, histórico, modos de treino, reconstrução com TPS, 	inspection, sessions, statistics, history, training modes, reconstruction with TPS, 
+3D de todos os puzzles.\n\n	3D for every puzzle.\n\n
+Desenvolvido por LPF · 2026\n	Developed by LPF · 2026\n
+Projeto de código aberto · Licença MIT\n\n	Open source project · MIT License\n\n
+Java 21 + JavaFX 21.\nDados em %USERPROFILE%\.cubing-lf	Java 21 + JavaFX 21.\nData in %USERPROFILE%\.cubing-lf
+Ajuda	Help
+Mantenha o espaço premido e largue para começar os 60 minutos	Hold space and release to start the 60 minutes
+Espaço para iniciar a inspeção  ·  Esc cancela	Space to start inspection  ·  Esc cancels
+Mantenha o espaço premido e largue para começar	Hold space and release to start
+Mantenha o espaço premido até ficar verde	Hold space until it turns green
+Continue a segurar...	Keep holding...
+Largue para começar!	Release to start!
+Enter termina e escreve a solução	Enter finishes and lets you type the solution
+Qualquer tecla pára  ·  limite 	Any key stops  ·  limit 
+Qualquer tecla pára	Any key stops
+Espaço inicia a inspeção  ·  pouse as mãos no Stackmat para começar	Space starts inspection  ·  put your hands on the Stackmat to start
+Pouse as mãos no Stackmat e comece quando ficar verde	Put your hands on the Stackmat and start when it turns green
+Pouse as mãos no Stackmat e comece quando estiver pronto  ·  Esc cancela	Put your hands on the Stackmat and start when ready  ·  Esc cancels
+Pare o Stackmat com as duas mãos	Stop the Stackmat with both hands
+Desligado (usar o teclado)	Off (use the keyboard)
+Nenhuma entrada de áudio encontrada	No audio input found
+Não foi possível abrir a entrada de áudio:\n	Could not open the audio input:\n
+Stackmat: ligado	Stackmat: connected
+Stackmat: sem sinal	Stackmat: no signal
+Resultados	Results
+Adicionar resultado...	Add result...
+Recorde pessoal! 	Personal best! 
+A gerar scramble...	Generating scramble...
+Erro ao gerar scramble: 	Error generating scramble: 
+Tentativas: 	Attempts: 
+Solves: 	Solves: 
+Média: 	Mean: 
+Apagar o tempo 	Delete the time 
+A sessão 	Session 
+ ainda está vazia.	 is still empty.
+ — Sessão 	 — Session 
+Adicionar tempo	Add time
+Tempo para o scramble atual\n(ex.: 12.34, 1:02.34 ou 1234; acabar em + para +2, ou escrever DNF)	Time for the current scramble\n(e.g. 12.34, 1:02.34 or 1234; end with + for +2, or type DNF)
+Tempo:	Time:
+Adicionar resultado	Add result
+Número de movimentos, ou a solução (é verificada com o scramble atual), ou DNF	Number of moves, or the solution (checked against the current scramble), or DNF
+Resultado:	Result:
+Resolvidos/tentados e o tempo, ex.: 9/10 58:23 ou 2/2 9:41.50	Solved/attempted and the time, e.g. 9/10 58:23 or 2/2 9:41.50
+Tempo inválido: 	Invalid time: 
+O resultado tem de ser entre 1 e 	The result must be between 1 and 
+ movimentos.	 moves.
+A solução tem mais de 	The solution has more than 
+ movimentos: fica DNF.	 moves: it is a DNF.
+A solução não resolve o cubo: fica DNF.	The solution does not solve the cube: it is a DNF.
+Resultado inválido: 	Invalid result: 
+\nExemplo: 9/10 58:23	\nExample: 9/10 58:23
+O tempo passa do limite de 	The time exceeds the limit of 
+ para 	 for 
+ cubos.	 cubes.
+Comentário	Comment
+Comentário:	Comment:
+Exportar tempos	Export times
+Erro ao exportar:\n	Export error:\n
+Gravar imagem do scramble	Save scramble image
+Imagem PNG	PNG image
+Não foi possível gravar a imagem:\n	Could not save the image:\n
+Não foi possível gravar os tempos:\n	Could not save the times:\n
+\nSolução: 	\nSolution: 
+\nReconstrução: 	\nReconstruction: 
+\nPontos: 	\nPoints: 
+Copiar scramble	Copy scramble
+Comentário...	Comment...
+Apagar...	Delete...
+Reconstrução...	Reconstruction...
+Ver reconstrução...	View reconstruction...
+Copiar solução	Copy solution
+Escreve movimentos (ex.: R U R' U') ou gera um scramble	Type moves (e.g. R U R' U') or generate a scramble
+Scramble aleatório	Random scramble
+Gera um scramble oficial para este puzzle	Generates an official scramble for this puzzle
+Mostrar	Show
+Mostra o puzzle depois destes movimentos	Shows the puzzle after these moves
+Inverter	Invert
+Troca pela sequência inversa (desfaz os movimentos)	Replaces it with the inverse sequence (undoes the moves)
+Repor	Reset
+Volta ao puzzle resolvido	Back to the solved puzzle
+Velocidade da animação	Animation speed
+Cubo 3D	3D Cube
+Velocidade	Speed
+Arrasta o cubo para o rodar · duplo clique repõe a vista · ▶ anima a sequência · ⤢ abre maior	Drag the cube to rotate it · double-click resets the view · ▶ animates the sequence · ⤢ opens it larger
+Não percebi estes movimentos para o 	I could not read these moves for the 
+A gerar…	Generating…
+Não foi possível gerar o scramble.	Could not generate the scramble.
+Só sei inverter sequências na notação de cubo (ex.: R U R' U').	Only sequences in cube notation can be inverted (e.g. R U R' U').
+3x3x3 Uma mão	3x3x3 One-Handed
+3x3x3 Às cegas	3x3x3 Blindfolded
+3x3x3 Menos movimentos	3x3x3 Fewest Moves
+3x3x3 Multi-cegas	3x3x3 Multi-Blind
+4x4x4 Às cegas	4x4x4 Blindfolded
+5x5x5 Às cegas	5x5x5 Blindfolded
+Oficial (WCA)	Official (WCA)
+Scramble normal de estado aleatório	Normal random-state scramble
+Cruz fácil	Easy cross
+Cruz resolúvel em 2 a 4 movimentos; o resto aleatório	Cross solvable in 2 to 4 moves; the rest random
+F2L (cruz feita)	F2L (cross done)
+Cruz resolvida; o resto aleatório	Cross solved; the rest random
+Último par + LL	Last pair + LL
+F2L feito menos o par da frente-direita; última camada aleatória	F2L done except the front-right pair; random last layer
+Última camada (OLL + PLL)	Last layer (OLL + PLL)
+F2L feito; última camada aleatória	F2L done; random last layer
+F2L feito e arestas da última camada orientadas	F2L done and last-layer edges oriented
+Última camada com arestas orientadas e esquinas por orientar; tudo permutado	Last layer with edges oriented and corners not oriented; everything permuted
+Última camada orientada; só falta permutar	Last layer oriented; only permutation left
+Esquinas da LL	LL corners
+Só as esquinas da última camada baralhadas	Only the last-layer corners scrambled
+Arestas da LL	LL edges
+Só as arestas da última camada baralhadas	Only the last-layer edges scrambled
+Só esquinas	Corners only
+Arestas resolvidas; esquinas aleatórias (treino de BLD)	Edges solved; random corners (BLD training)
+Só arestas	Edges only
+Esquinas resolvidas; arestas aleatórias (treino de BLD)	Corners solved; random edges (BLD training)
+Só movimentos R e U (25 movimentos aleatórios)	R and U moves only (25 random moves)
+Só movimentos L e U (25 movimentos aleatórios)	L and U moves only (25 random moves)
+Só movimentos R, U e F (25 movimentos aleatórios)	R, U and F moves only (25 random moves)
+Forma de cubo	Cube shape
+Já em forma de cubo; só falta resolver as peças	Already in cube shape; only the pieces are left
+Movimentos aleatórios	Random moves
+30 movimentos aleatórios, como o tipo "random move" do csTimer	30 random moves, like csTimer's "random move" type
+símbolo inesperado «	unexpected symbol «
+Posição 	Position 
+comentário /* sem */	comment /* without */
+falta «,» (comutador) ou «:» (conjugado)	missing «,» (commutator) or «:» (conjugate)
+movimento desconhecido «	unknown move «
+falta «	missing «
+Movimento de Clock inválido: 	Invalid Clock move: 
+ movimentos	 moves
+reconstrução com erro	reconstruction with errors
+ · não resolve	 · does not solve
+Camadas desalinhadas: não é possível fazer /	Layers misaligned: cannot do /
+Scramble de Square-1 inválido: 	Invalid Square-1 scramble: 
+Entrada de áudio não encontrada: 	Audio input not found: 
+Sim	Yes
+Não	No
+Cancelar	Cancel
+Guardar	Save
+Escreva a solução (tempo usado: 	Type the solution (time used: 
+Faces e largas contam 1 movimento (R, U', F2, Rw...); rotações x, y, z contam 0.	Face and wide turns count 1 move (R, U', F2, Rw...); rotations x, y, z count 0.
+ex.: R U R' F2 ...	e.g. R U R' F2 ...
+0 movimentos	0 moves
+ (as voltas do meio M, E e S não são permitidas)	 (slice moves M, E and S are not allowed)
+ movimentos  ·  ✗ não resolve o cubo (fica DNF)	 moves  ·  ✗ does not solve the cube (DNF)
+ movimentos  ·  mais de 	 moves  ·  more than 
+ (fica DNF)	 (DNF)
+ movimentos  ·  ✓ resolve o cubo	 moves  ·  ✓ solves the cube
+Simplificar	Simplify
+Expande comutadores e grupos, tira comentários e junta movimentos seguidos (R R → R2, R R' → nada)	Expands commutators and groups, removes comments and merges consecutive moves (R R → R2, R R' → nothing)
+Copiar scramble inverso	Copy inverse scramble
+Para a técnica NISS: resolver o inverso do scramble e depois inverter a solução	For the NISS technique: solve the inverse scramble and then invert the solution
+Copiado!	Copied!
+Escreva a solução, ou carregue em DNF.	Type the solution, or press DNF.
+Tempo: 	Time: 
+\nQuantos cubos ficaram resolvidos?	\nHow many cubes were solved?
+Resolvidos não pode passar dos tentados	Solved cannot exceed attempted
+DNF (pontos: 	DNF (points: 
+; são precisos 2 resolvidos e pontos ≥ 0)	; at least 2 solved and points ≥ 0 are needed)
+Pontos: 	Points: 
+  (resolvidos − não resolvidos)	  (solved − unsolved)
+Resolvidos:	Solved:
+Tentados:	Attempted:
+Ajuda — Manual de funcionamento	Help — User manual
+Procurar no manual...	Search the manual...
+◀ Anterior	◀ Previous
+Seguinte ▶	Next ▶
+Fechar	Close
+Nada encontrado para «	Nothing found for «
+O manual não foi encontrado.	The manual was not found.
+Não foi possível ler o manual: 	Could not read the manual: 
+Procura: «	Search: «
+Histórico — 	History — 
+Gráfico	Chart
+Histograma	Histogram
+Resumo	Summary
+Pontos	Points
+Movimentos	Moves
+Tempo (s)	Time (s)
+Tentativas	Attempts
+Cubos resolvidos	Cubes solved
+Cubos tentados	Cubes attempted
+Pior	Worst
+Média (sem DNF)	Mean (excluding DNF)
+Mediana	Median
+Desvio padrão	Standard deviation
+Reconstruções	Reconstructions
+Movimentos (média)	Moves (mean)
+TPS (média)	TPS (mean)
+Geral	General
+Médias	Averages
+Copiar para a área de transferência	Copy to clipboard
+Melhor: 	Best: 
+Melhor média de 3: 	Best mean of 3: 
+Melhor ao	Best ao
+   (atual 	   (current 
+   Solução: 	   Solution: 
+\n      Reconstrução (	\n      Reconstruction (
+Ícones gravados em 	Icons saved in 
+Desenvolvido por LPF · 2026	Developed by LPF · 2026
+Animar o scramble a partir do puzzle resolvido	Animate the scramble from the solved puzzle
+Arraste para rodar · duplo clique repõe a vista	Drag to rotate · double-click resets the view
+Abrir numa janela maior	Open in a larger window
+▶  Animar scramble	▶  Animate scramble
+Repor vista	Reset view
+Puzzle em 3D	3D puzzle
+Apagar reconstrução	Delete reconstruction
+Reconstrução	Reconstruction
+\nEscreva a solução que fez (pode pôr comentários com //	\nType the solution you did (you can add comments with //
+, comutadores [R, U], conjugados [R: U] e repetições (R U)3	, commutators [R, U], conjugates [R: U] and repetitions (R U)3
+ex.:\ny' R' D2 F // cruz\nU R U' R' // 1.º par\n...	e.g.:\ny' R' D2 F // cross\nU R U' R' // 1st pair\n...
+movimentos separados por espaços	moves separated by spaces
+Ainda sem reconstrução.	No reconstruction yet.
+  ·  ✓ resolve o cubo	  ·  ✓ solves the cube
+  ·  ✗ ainda não resolve o cubo	  ·  ✗ does not solve the cube yet
+▶ Ver	▶ Play
+Reproduz a solução no 3D a partir do cubo baralhado	Plays the solution in 3D from the scrambled cube
+Junta movimentos seguidos da mesma camada (R R → R2, R R' → nada); tira os comentários	Merges consecutive moves of the same layer (R R → R2, R R' → nothing); removes comments
+Não foi possível desenhar o scramble	Could not draw the scramble
+Cronómetro	Timer
+Scrambles WCA, inspeção, estatísticas e sessões.	WCA scrambles, inspection, statistics and sessions.
+Cubo virtual com notação, animação e atalhos de teclado.	Virtual cube with notation, animation and keyboard shortcuts.
+Introduz as cores do cubo e recebe a solução passo a passo.	Enter the cube's colours and get a step-by-step solution.
+Aprender	Learn
+Tutoriais, manuais em PDF e vídeos do canal.	Tutorials, PDF manuals and channel videos.
+Cronómetro · Cubo 3D · Solver · Aprender  ·  versão 	Timer · 3D Cube · Solver · Learn  ·  version 
+Desenvolvido por LPF  ·  2026	Developed by LPF  ·  2026
+Projeto de código aberto	Open source project
+Em construção	Under construction
+Idioma	Language
+O idioma muda da próxima vez que abrir a Cubing LF.	The language changes the next time you open Cubing LF.
+Fechar a Cubing LF agora?	Close Cubing LF now?
+Cubing LF	Cubing LF
+Stackmat	Stackmat
+Puzzle:	Puzzle:
+Cubing LF 	Cubing LF 
+Puzzle	Puzzle
+Pyraminx	Pyraminx
+Skewb	Skewb
+Megaminx	Megaminx
+Square-1	Square-1
+Clock	Clock
+ZBLL / COLL	ZBLL / COLL
+ HTM · 	 HTM · 
+ QTM · 	 QTM · 
+ STM · 	 STM · 
+ ETM	 ETM
+ STM	 STM
+ · %.2f TPS	 · %.2f TPS
+Scramble: 	Scramble: 
+Manual	Manual
+Solve	Solve
+Solves	Solves
+DNF / +2	DNF / +2
+  ·  %.2f TPS	  ·  %.2f TPS
+Solver	Solver

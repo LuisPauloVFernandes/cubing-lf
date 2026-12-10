@@ -1,0 +1,68 @@
+/* Tema escuro da Cubing LF. O vermelho é a cor do logótipo. */
+.root {
+    -lf-fundo: #16181d;
+    -lf-menu: #1e2128;
+    -lf-texto: #e8e9ec;
+    -lf-texto-suave: #9aa0ab;
+    -lf-vermelho: #d62828;
+    -fx-font-family: "Segoe UI", "Helvetica", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.janela { -fx-background-color: -lf-fundo; }
+
+.menu-lateral {
+    -fx-background-color: -lf-menu;
+    -fx-pref-width: 220px;
+    -fx-border-color: transparent #2a2e37 transparent transparent;
+}
+
+.logo {
+    -fx-text-fill: -lf-texto;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.botao-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: -lf-texto-suave;
+    -fx-font-size: 15px;
+    -fx-padding: 10 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+.botao-menu:hover { -fx-background-color: #272b34; -fx-text-fill: -lf-texto; }
+.botao-menu:selected {
+    -fx-background-color: #2f343f;
+    -fx-text-fill: -lf-texto;
+    -fx-border-color: transparent transparent transparent -lf-vermelho;
+    -fx-border-width: 0 0 0 3;
+}
+
+.creditos { -fx-text-fill: #6b717c; -fx-font-size: 11px; -fx-padding: 0 0 0 8; }
+
+.vista-icone { -fx-font-size: 56px; }
+.vista-titulo { -fx-text-fill: -lf-texto; -fx-font-size: 30px; -fx-font-weight: bold; }
+.vista-descricao { -fx-text-fill: -lf-texto-suave; -fx-font-size: 16px; }
+.vista-estado {
+    -fx-text-fill: -lf-vermelho;
+    -fx-font-size: 12px;
+    -fx-padding: 4 10;
+    -fx-border-color: -lf-vermelho;
+    -fx-border-radius: 12;
+}
+
+/* escolha do idioma (menu lateral) */
+.idioma-titulo { -fx-text-fill: #6b717c; -fx-font-size: 11px; -fx-padding: 0 4 0 0; }
+.botao-idioma {
+    -fx-background-color: transparent;
+    -fx-text-fill: -lf-texto-suave;
+    -fx-font-size: 11px;
+    -fx-padding: 2 8;
+    -fx-background-radius: 6;
+    -fx-border-color: #3a3f4a;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+.botao-idioma:hover { -fx-text-fill: -lf-texto; }
+.botao-idioma:selected { -fx-background-color: #2f343f; -fx-text-fill: -lf-texto; -fx-border-color: -lf-vermelho; }
